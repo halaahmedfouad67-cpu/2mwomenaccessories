@@ -14,7 +14,7 @@ export default async function OrderPage({ params, searchParams }: { params: Prom
   const order = t ? getOrderByNumber(number, t) : null;
   if (!order) notFound();
 
-  const waText = `أهلاً لؤلؤة، أنا ${order.customerName} وعملت طلب رقم ${order.number} بإجمالي ${formatPrice(order.total)}${order.paymentMethod === "instapay" ? "، وعايزة بيانات التحويل على إنستاباي" : ""}`;
+  const waText = `أهلاً 2M، أنا ${order.customerName} وعملت طلب رقم ${order.number} بإجمالي ${formatPrice(order.total)}${order.paymentMethod === "instapay" ? "، وعايزة بيانات التحويل على إنستاباي" : ""}`;
 
   return (
     <div className="container-lux max-w-3xl py-16">

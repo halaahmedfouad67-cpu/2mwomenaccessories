@@ -15,8 +15,8 @@ export default function AboutPage() {
   return (
     <>
       <section className="bg-gradient-to-bl from-blush via-cream to-beige py-20 text-center">
-        <p className="eyebrow">About Loulwa</p>
-        <h1 className="mt-4 text-4xl font-bold sm:text-5xl">حكاية لؤلؤة</h1>
+        <p className="eyebrow">About 2M</p>
+        <h1 className="mt-4 text-4xl font-bold sm:text-5xl">حكاية 2M</h1>
         <p className="mx-auto mt-6 max-w-2xl px-4 text-lg leading-8 text-muted">بدأنا بحلم بسيط: إن كل ست تلاقي إكسسوار راقي يعبّر عنها، بجودة عالية وسعر مناسب، من غير ما تضطر تدور كتير.</p>
       </section>
 
@@ -27,7 +27,7 @@ export default function AboutPage() {
         </div>
         <div className="space-y-6 leading-8 text-muted">
           <h2 className="text-3xl font-bold text-ink">من شغف صغير لبراند بتحبه آلاف الستات</h2>
-          <p>بدأت لؤلؤة سنة 2019 من ورشة صغيرة في القاهرة، بمجموعة محدودة من الخواتم والسلاسل المصنوعة بإيد مصرية. ومع حب عميلاتنا وثقتهم، كبرنا لنقدم النهارده تشكيلة كاملة من الخواتم والأساور والسلاسل والحلقان وإكسسوارات الشعر.</p>
+          <p>بدأت 2M سنة 2019 من ورشة صغيرة في القاهرة، بمجموعة محدودة من الخواتم والسلاسل المصنوعة بإيد مصرية. ومع حب عميلاتنا وثقتهم، كبرنا لنقدم النهارده تشكيلة كاملة من الخواتم والأساور والسلاسل والحلقان وإكسسوارات الشعر.</p>
           <p>بنشتغل مع أفضل الموردين، وبنستخدم الفضة الإسترليني والستانلس ستيل المطلي بطبقات ذهب سميكة عشان القطعة تفضل معاكي سنين. وكل قطعة بتوصلك في علبة هدية فاخرة، لأنك تستاهلي.</p>
           <Link href="/shop" className="btn-gold">تسوقي المجموعة</Link>
         </div>

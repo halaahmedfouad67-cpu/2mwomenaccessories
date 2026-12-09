@@ -145,7 +145,7 @@ export default function HomePage() {
           <div>
             <p className="eyebrow">Our Story</p>
             <h2 className="mt-3 text-3xl font-bold sm:text-4xl">صُنعت لتكون جزءًا من حكايتك</h2>
-            <p className="mt-6 leading-8 text-muted">في لؤلؤة بنؤمن إن الإكسسوار مش مجرد زينة، هو تفصيلة بتعبّر عن شخصيتك. بنختار خاماتنا بعناية، ونصمم كل قطعة عشان تعيش معاكي سنين وتفضل لامعة زي أول يوم.</p>
+            <p className="mt-6 leading-8 text-muted">في 2M بنؤمن إن الإكسسوار مش مجرد زينة، هو تفصيلة بتعبّر عن شخصيتك. بنختار خاماتنا بعناية، ونصمم كل قطعة عشان تعيش معاكي سنين وتفضل لامعة زي أول يوم.</p>
             <Link href="/about" className="btn-dark mt-8">اعرفي أكثر عنا</Link>
           </div>
         </div>
@@ -168,7 +168,7 @@ export default function HomePage() {
       {/* Newsletter */}
       <section className="container-lux">
         <div className="rounded-[2.5rem] bg-gradient-to-l from-gold-soft via-cream to-blush px-6 py-14 text-center">
-          <h2 className="text-3xl font-bold">انضمي لعائلة لؤلؤة</h2>
+          <h2 className="text-3xl font-bold">انضمي لعائلة 2M</h2>
           <p className="mx-auto mt-3 max-w-md text-muted">كوني أول من يعرف بالتشكيلات الجديدة والعروض الحصرية.</p>
           <NewsletterForm />
         </div>

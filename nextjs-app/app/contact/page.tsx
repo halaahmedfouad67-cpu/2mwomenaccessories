@@ -22,7 +22,7 @@ export default function ContactPage() {
       </section>
       <section className="container-lux grid gap-10 py-16 lg:grid-cols-[1fr_1.4fr]">
         <div className="space-y-4">
-          <a href={whatsappLink("أهلاً لؤلؤة، عندي استفسار")} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 rounded-[2rem] bg-[#25D366] p-6 text-white shadow-lg transition hover:brightness-105">
+          <a href={whatsappLink("أهلاً 2M، عندي استفسار")} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 rounded-[2rem] bg-[#25D366] p-6 text-white shadow-lg transition hover:brightness-105">
             <WhatsappIcon className="h-10 w-10" />
             <span><b className="block text-lg">الأسرع: كلمينا على واتساب</b><span className="text-sm text-white/90">بنرد عادةً خلال دقائق</span></span>
           </a>

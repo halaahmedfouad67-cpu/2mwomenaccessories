@@ -1,4 +1,4 @@
-# لؤلؤة LOULWA — Women's accessories store
+# 2M WOMEN ACCESSORIES — Women's accessories store
 
 Next.js 16 (App Router) + TypeScript + Tailwind CSS 4 + SQLite (built-in `node:sqlite`) + Zod. Arabic, RTL, mobile first.
 

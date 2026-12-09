@@ -78,7 +78,7 @@ export default function ProductPurchase({ product, categoryName }: { product: Pr
             {added ? <><CheckIcon className="h-5 w-5" />تمت الإضافة</> : soldOut ? "نفدت الكمية" : <><BagIcon className="h-5 w-5" />أضيفي إلى السلة</>}
           </button>
         </div>
-        <a href={whatsappLink(`أهلاً لؤلؤة، حابة أطلب: ${product.name} - اللون: ${color.name} - الكمية: ${qty}`)} target="_blank" rel="noopener noreferrer"
+        <a href={whatsappLink(`أهلاً 2M، حابة أطلب: ${product.name} - اللون: ${color.name} - الكمية: ${qty}`)} target="_blank" rel="noopener noreferrer"
           className="btn mt-3 w-full border border-[#25D366]/40 !py-3.5 text-[#128C4A] hover:bg-[#25D366]/10">
           <WhatsappIcon className="h-5 w-5" />اطلبي مباشرة عبر واتساب
         </a>
