@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 export default function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link href="/" className="group flex flex-col items-center leading-none" aria-label={`${site.name} - الصفحة الرئيسية`}>
-      <span dir="ltr" className={`font-display text-2xl font-bold sm:text-3xl ${light ? "text-ivory" : "text-ink"}`}>
+      <span dir="ltr" className={`font-display text-4xl leading-none font-bold sm:text-5xl ${light ? "text-ivory" : "text-ink"}`}>
         {site.name}
         <span className="text-gold">.</span>
       </span>
