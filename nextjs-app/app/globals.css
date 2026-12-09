@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #fbf8f3;
+  --color-cream: #f6efe4;
+  --color-beige: #efe6d8;
+  --color-sand: #e3d3bc;
+  --color-gold: #a8823a;
+  --color-gold-light: #d9b970;
+  --color-gold-soft: #f1e3c2;
+  --color-blush: #f6e1e1;
+  --color-rose: #c98a8f;
+  --color-rose-deep: #a8636a;
+  --color-ink: #3a2e26;
+  --color-muted: #7a6a5c;
+
+  --font-display: "El Messiri", "Cormorant Garamond", serif;
+  --font-body: "Tajawal", system-ui, sans-serif;
+  --font-latin: "Cormorant Garamond", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory text-ink font-body antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold;
+  }
+}
+
+@utility container-lux {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-bold tracking-wide transition duration-300 disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-gold {
+  @apply btn bg-gradient-to-l from-gold to-gold-light text-white shadow-[0_10px_30px_-12px_rgba(168,130,58,0.7)] hover:shadow-[0_14px_34px_-10px_rgba(168,130,58,0.8)] hover:brightness-105;
+}
+@utility btn-outline {
+  @apply btn border border-gold/50 text-ink hover:border-gold hover:bg-gold-soft/50;
+}
+@utility btn-dark {
+  @apply btn bg-ink text-ivory hover:bg-ink/90;
+}
+@utility eyebrow {
+  @apply font-latin text-sm tracking-[0.35em] text-gold uppercase;
+}
+@utility field {
+  @apply w-full rounded-xl border border-sand bg-white/80 px-4 py-3 text-ink placeholder:text-muted/60 transition focus:border-gold focus:ring-2 focus:ring-gold/20 focus:outline-none;
+}
+@utility label {
+  @apply mb-1.5 block text-sm font-bold text-ink;
+}
+@utility gold-divider {
+  @apply mx-auto h-px w-24 bg-gradient-to-l from-transparent via-gold to-transparent;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fade-up 0.7s ease both; }
+
+@keyframes drawer-in {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+.animate-drawer { animation: drawer-in 0.35s cubic-bezier(.2,.8,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
